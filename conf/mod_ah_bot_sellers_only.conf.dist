@@ -1,0 +1,42 @@
+[worldserver]
+
+###################################################################################################
+# AH BOT SELLERS ONLY
+#
+#    All three settings are applied by ".reload config", no restart needed.
+#
+#    AhBotSellersOnly.Enable
+#        Description: Block players from posting auctions, so only AH Bot Plus stocks the auction
+#                     house. Only the auction house is affected: browsing, bidding, buyout,
+#                     cancelling, trade and mail keep working. Player auctions that already exist
+#                     run out normally.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+#
+
+AhBotSellersOnly.Enable = 1
+
+#
+#    AhBotSellersOnly.ExemptSecurityLevel
+#        Description: Accounts whose security level is at or above this value may still post
+#                     auctions.
+#                     1 - moderator
+#                     2 - game master
+#                     3 - administrator
+#        Default:     0 - (Nobody is exempt)
+#
+
+AhBotSellersOnly.ExemptSecurityLevel = 0
+
+#
+#    AhBotSellersOnly.Message
+#        Description: Chat message shown to a player whose auction post was blocked, at most once
+#                     every 5 seconds per player. Leave empty ("") to send no chat message; the
+#                     auction window still gets its error.
+#        Default:     "Players cannot post auctions on this realm."
+#
+
+AhBotSellersOnly.Message = "Players cannot post auctions on this realm."
+
+#
+###################################################################################################
